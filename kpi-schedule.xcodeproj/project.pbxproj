@@ -14,6 +14,8 @@
 		5091E8D03061107200C83BDC /* kpi_scheduleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5091E8CF3061107200C83BDC /* kpi_scheduleTests.swift */; };
 		5091E8DA3061107200C83BDC /* kpi_scheduleUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5091E8D93061107200C83BDC /* kpi_scheduleUITests.swift */; };
 		5091E8DC3061107200C83BDC /* kpi_scheduleUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5091E8DB3061107200C83BDC /* kpi_scheduleUITestsLaunchTests.swift */; };
+		50DC2B3430C9E70A00E47805 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50DC2B3330C9E70A00E47805 /* Models.swift */; };
+		50DC2B3630C9E74B00E47805 /* Scenario.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50DC2B3530C9E74B00E47805 /* Scenario.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -44,6 +46,8 @@
 		5091E8D53061107200C83BDC /* kpi-scheduleUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "kpi-scheduleUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		5091E8D93061107200C83BDC /* kpi_scheduleUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = kpi_scheduleUITests.swift; sourceTree = "<group>"; };
 		5091E8DB3061107200C83BDC /* kpi_scheduleUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = kpi_scheduleUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		50DC2B3330C9E70A00E47805 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		50DC2B3530C9E74B00E47805 /* Scenario.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scenario.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -96,6 +100,8 @@
 			children = (
 				5091E8BE3061107000C83BDC /* kpi_scheduleApp.swift */,
 				5091E8C03061107000C83BDC /* ContentView.swift */,
+				50DC2B3530C9E74B00E47805 /* Scenario.swift */,
+				50DC2B3330C9E70A00E47805 /* Models.swift */,
 				5091E8C23061107200C83BDC /* Assets.xcassets */,
 				5091E8C43061107200C83BDC /* Preview Content */,
 			);
@@ -257,6 +263,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				50DC2B3430C9E70A00E47805 /* Models.swift in Sources */,
+				50DC2B3630C9E74B00E47805 /* Scenario.swift in Sources */,
 				5091E8C13061107000C83BDC /* ContentView.swift in Sources */,
 				5091E8BF3061107000C83BDC /* kpi_scheduleApp.swift in Sources */,
 			);
